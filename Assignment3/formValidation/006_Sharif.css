@@ -1,0 +1,245 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    font-family: Arial, sans-serif;
+    background-color: #eef6ee;
+    color: #403b37;
+    line-height: 1.5;
+}
+
+.top-bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 1rem;
+    padding: 0.8rem 2rem;
+    background-color: #315d47;
+    color: #fff;
+}
+
+.top-bar .brand {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    color: #fff;
+    font-size: 1.3rem;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.top-bar img {
+    width: 48px;
+    height: 48px;
+    border: 2px solid #8b1010;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.top-bar a.back {
+    padding: 0.5rem 0.9rem;
+    border: 1px solid #fff;
+    border-radius: 4px;
+    color: #fff;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.top-bar a.back:hover {
+    background-color: #a48a8a;
+}
+
+.page {
+    width: 92%;
+    max-width: 620px;
+    margin: 2rem auto;
+}
+
+.form-title {
+    margin-bottom: 1.2rem;
+    padding: 1.2rem;
+    border-radius: 10px;
+    background: linear-gradient(135deg, #315d47, #4d8063);
+    color: #fff;
+    text-align: center;
+}
+
+.form-title p {
+    margin-top: 0.3rem;
+    font-size: 0.95rem;
+}
+
+form {
+    padding: 1.5rem;
+    border: 3px solid #315d47;
+    border-radius: 14px;
+    background-color: #fff;
+    box-shadow: 0 6px 18px rgb(49 93 71 / 15%);
+}
+
+.fields {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1rem 1.25rem;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 0.3rem;
+    padding: 0.4rem;
+    border-radius: 8px;
+}
+
+.form-group > label,
+.group-label {
+    color: #315d47;
+    font-weight: bold;
+    font-size: 0.95rem;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="number"],
+input[type="password"],
+select {
+    min-height: 42px;
+    padding: 0.5rem 0.8rem;
+    border: 2px solid #b9d5c4;
+    border-radius: 8px;
+    background-color: #fff;
+    color: #403b37;
+    font-family: inherit;
+    font-size: 1rem;
+}
+
+.option-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem 1.2rem;
+}
+
+.option-row label {
+    display: flex;
+    align-items: center;
+    gap: 0.4rem;
+    cursor: pointer;
+}
+
+.hint {
+    color: #6f756e;
+    font-size: 0.8rem;
+}
+
+.error-msg {
+    min-height: 1.1rem;
+    color: #b00020;
+    font-size: 0.85rem;
+    font-weight: bold;
+}
+
+/* focus state (set by the focus event in JS) */
+.form-group.focused input,
+.form-group.focused select {
+    border-color: #315d47;
+    outline: 3px solid #d9eee1;
+}
+
+.form-group.focused {
+    background-color: #f1f8f3;
+}
+
+/* error state */
+.form-group.has-error input,
+.form-group.has-error select {
+    border-color: #b00020;
+    background-color: #fdecee;
+}
+
+.form-group.has-error .group-label,
+.form-group.has-error > label {
+    color: #b00020;
+}
+
+/* valid state */
+.form-group.is-valid input,
+.form-group.is-valid select {
+    border-color: #2e8b57;
+    background-color: #f0faf3;
+}
+
+.full-width {
+    grid-column: 1 / -1;
+}
+
+.btn-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.8rem;
+    margin-top: 1.3rem;
+}
+
+button {
+    padding: 0.75rem 1.4rem;
+    border: 2px solid #315d47;
+    border-radius: 6px;
+    background-color: #315d47;
+    color: #fff;
+    font-family: inherit;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #1e392b;
+}
+
+button.secondary {
+    background-color: #fff;
+    color: #315d47;
+}
+
+button.secondary:hover {
+    background-color: #d9eee1;
+}
+
+.success-box {
+    display: none;
+    margin-top: 1.2rem;
+    padding: 1rem 1.2rem;
+    border: 2px solid #2e8b57;
+    border-radius: 10px;
+    background-color: #e6f6ec;
+    color: #1e5c3a;
+    font-weight: bold;
+}
+
+.success-box.show {
+    display: block;
+}
+
+.total-box {
+    padding: 0.8rem 1rem;
+    border: 1px solid #b9d5c4;
+    border-radius: 8px;
+    background: linear-gradient(135deg, #fff, #d9eee1);
+    color: #315d47;
+    font-weight: bold;
+}
+
+@media (max-width: 650px) {
+    .fields {
+        grid-template-columns: 1fr;
+    }
+
+    .top-bar {
+        justify-content: center;
+        padding: 0.7rem 1rem;
+    }
+}

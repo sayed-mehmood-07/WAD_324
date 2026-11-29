@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Customer Registration | Al Karam Kebab</title>
+    <link rel="stylesheet" href="006_Sharif.css">
+    <script src="006_Sharif.js" defer></script>
+</head>
+<body>
+
+    <header class="top-bar">
+        <a class="brand" href="../index.html">
+            <img src="../assets/images/logo.jpg" alt="Al Karam Kebab Logo">
+            <span>AL KARAM KEBAB</span>
+        </a>
+        <a class="back" href="../index.html">Back to Home</a>
+    </header>
+
+    <main class="page">
+        <div class="form-title">
+            <h1>Customer Registration</h1>
+            <p>Member 1: 006 Sharif. Join Al Karam Kebab for offers and quick ordering.</p>
+        </div>
+
+        <!-- novalidate: we validate with our own JavaScript instead of the browser's built-in messages -->
+        <form id="registerForm" novalidate>
+            <div class="fields">
+
+                <div class="form-group" id="group-fullName">
+                    <label for="fullName">Full Name</label>
+                    <input type="text" id="fullName" name="fullName" placeholder="e.g. Sharif Khan">
+                    <small class="error-msg"></small>
+                </div>
+
+                <div class="form-group" id="group-email">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" name="email" placeholder="name@example.com">
+                    <small class="error-msg"></small>
+                </div>
+
+                <div class="form-group" id="group-phone">
+                    <label for="phone">Phone Number</label>
+                    <input type="text" id="phone" name="phone" placeholder="03001234567">
+                    <small class="hint">Format: 03XXXXXXXXX or +923XXXXXXXXX</small>
+                    <small class="error-msg"></small>
+                </div>
+
+                <div class="form-group" id="group-age">
+                    <label for="age">Age</label>
+                    <input type="number" id="age" name="age" placeholder="16 to 80">
+                    <small class="error-msg"></small>
+                </div>
+
+                <div class="form-group" id="group-password">
+                    <label for="password">Password</label>
+                    <input type="password" id="password" name="password" placeholder="Min 8 characters">
+                    <small class="hint">At least 8 characters with a letter and a number.</small>
+                    <small class="error-msg"></small>
+                </div>
+
+                <div class="form-group" id="group-city">
+                    <label for="city">City</label>
+                    <select id="city" name="city">
+                        <option value="">-- Select your city --</option>
+                        <option value="Islamabad">Islamabad</option>
+                        <option value="Rawalpindi">Rawalpindi</option>
+                        <option value="Lahore">Lahore</option>
+                        <option value="Karachi">Karachi</option>
+                        <option value="Peshawar">Peshawar</option>
+                    </select>
+                    <small class="error-msg"></small>
+                </div>
+
+                <div class="form-group full-width" id="group-favourite">
+                    <span class="group-label">Favourite Food</span>
+                    <div class="option-row">
+                        <label><input type="radio" name="favourite" value="Kebab"> Kebab</label>
+                        <label><input type="radio" name="favourite" value="Burgers"> Burgers</label>
+                        <label><input type="radio" name="favourite" value="Pizza"> Pizza</label>
+                    </div>
+                    <small class="error-msg"></small>
+                </div>
+
+                <div class="form-group full-width" id="group-terms">
+                    <div class="option-row">
+                        <label><input type="checkbox" id="terms" name="terms"> I agree to the terms and conditions</label>
+                    </div>
+                    <small class="error-msg"></small>
+                </div>
+
+            </div>
+
+            <div class="btn-row">
+                <button type="submit">Register</button>
+                <button type="reset" class="secondary" id="resetBtn">Reset</button>
+            </div>
+
+            <div class="success-box" id="successBox"></div>
+        </form>
+    </main>
+
+</body>
+</html>
