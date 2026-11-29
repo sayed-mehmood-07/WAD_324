@@ -68,7 +68,7 @@ How shared code is loaded: `index.html` uses `<script src="index.js" defer>`; th
 | Member 2 | Shukria | 064 |
 | Member 3 | Mehmood | 007 |
 
-Group Leader: PLACEHOLDER
+Group Leader: Sharif
 
 ## Individual Member Contributions
 
@@ -81,31 +81,23 @@ Group Leader: PLACEHOLDER
 
 | Member | Link |
 |---|---|
-| Member 1 | PLACEHOLDER: add GitHub repository URL |
-| Member 2 | PLACEHOLDER: add GitHub repository URL |
-| Member 3 | PLACEHOLDER: add GitHub repository URL |
+| Member 1 |sharif : https://github.com/sharifmasoor/WAD.git |
+| Member 2 | shukria: https://github.com/shukriafarzan34-a11y/WAD-Practice
+| Member 3 | sayed mehmood: https://github.com/sayed-mehmood-07/WAD_324.git
 
 ## Vercel Deployment Links
 
 | Member | Link |
 |---|---|
-| Member 1 | PLACEHOLDER: add Vercel URL after deploying |
-| Member 2 | PLACEHOLDER: add Vercel URL after deploying |
-| Member 3 | PLACEHOLDER: add Vercel URL after deploying |
+| Member 1 | sharif: https://wad-assignment3-one.vercel.app
+| Member 2 | shukria: ahttps://wad-practice-assignment3.vercel.app/
+| Member 3 | sayed mehmood: https://wad324-assignment3.vercel.app
 
 ## Bonus Implementations
 
-- **Bonus 1 (GitHub collaboration):** PLACEHOLDER: write "Completed" or "Not attempted".
+- **Bonus 1 (GitHub collaboration):** Not attempted.
 - **Bonus 2 (localStorage):** Completed. The dark/light theme choice is saved with `localStorage.setItem()` and read back with `localStorage.getItem()` on every page (`index.js`).
-- **Bonus 3 (individual feature):** Member 1: `bonuses/006_Sharif_bonus.*` (Bill Splitter). Members 2 and 3: PLACEHOLDER (optional).
-
-## Pull Request Links (Bonus 1)
-
-| Member | Pull Request / commits |
-|---|---|
-| Member 1 | PLACEHOLDER |
-| Member 2 | PLACEHOLDER |
-| Member 3 | PLACEHOLDER |
+- **Bonus 3 (individual feature):** Member 1: `bonuses/006_Sharif_bonus.*` (Bill Splitter). Members 2 and 3: Not attempted.
 
 ## How to Run Locally
 
