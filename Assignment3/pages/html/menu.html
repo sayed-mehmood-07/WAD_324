@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Menu | Al Karam Kebab - Montilla</title>
+  <!-- index.css = shared navbar/footer styles, menu.css = this page only -->
+  <link rel="stylesheet" href="../../index.css">
+  <link rel="stylesheet" href="../css/menu.css">
+  <!-- index.js (shared) must come BEFORE menu.js because menu.js uses lazyLoadImages() from it -->
+  <script src="../../index.js" defer></script>
+  <script src="../js/menu.js" defer></script>
+</head>
+<body data-page="menu" data-root="../../">
+
+  <!-- ===== PAGE TITLE ===== -->
+  <section class="hero">
+    <h1>Our Menu</h1>
+    <p>Fresh kebab, pizza, burgers and more </p>
+  </section>
+
+  <main class="container">
+
+    <!-- ===== SEARCH + SORT ===== -->
+    <div class="toolbar">
+      <div class="tool-group tool-search">
+        <label for="search-input">Search</label>
+        <input type="text" id="search-input" placeholder="Search food (e.g. chicken)">
+      </div>
+      <div class="tool-group">
+        <label for="sort-select">Sort by</label>
+        <select id="sort-select">
+          <option value="default">Default order</option>
+          <option value="price-asc">Price: Low to High</option>
+          <option value="price-desc">Price: High to Low</option>
+          <option value="name-asc">Name: A to Z</option>
+        </select>
+      </div>
+    </div>
+
+    <!-- ===== CATEGORY FILTER (buttons carry data-category) ===== -->
+    <div class="categories" id="categories">
+      <button type="button" class="cat-btn active" data-category="all">All</button>
+      <button type="button" class="cat-btn" data-category="kebab">Kebab</button>
+      <button type="button" class="cat-btn" data-category="pizza">Pizza</button>
+      <button type="button" class="cat-btn" data-category="burgers">Burgers</button>
+      <button type="button" class="cat-btn" data-category="chicken">Chicken</button>
+      <button type="button" class="cat-btn" data-category="plates">Plates</button>
+      <button type="button" class="cat-btn" data-category="deals">Deals</button>
+    </div>
+
+    <p class="result-count" id="result-count"></p>
+
+    <section class="grid" id="menu-grid"></section>
+
+    <section class="cart-panel" id="cart-section">
+      <h2>Your Order</h2>
+      <p class="cart-message" id="cart-message">Click "Add to Cart" on any item.</p>
+      <ul class="cart-list" id="cart-list"></ul>
+      <div class="cart-totals">
+        <span>Total items: <strong id="cart-items">0</strong></span>
+        <span>Total price: <strong id="cart-total">Rs 0</strong></span>
+      </div>
+      <button type="button" class="btn" id="clear-cart">Clear Cart</button>
+    </section>
+
+  </main>
+
+  <!-- small cart summary that stays on screen; the link jumps to the Your Order section -->
+  <a class="cart-pill" href="#cart-section" id="cart-pill">Cart: 0 items | Rs 0</a>
+
+</body>
+</html>
