@@ -1,0 +1,116 @@
+* { 
+    margin: 0;
+     padding: 0;
+      box-sizing: border-box;
+     }
+
+body {
+    min-height: 100vh;
+    padding: 1.5rem 1rem;
+    font-family: Arial, sans-serif;
+    background-color: #eef6ee;
+    color: #403b37;
+}
+
+.card {
+    width: 100%;
+    max-width: 460px;
+    margin: 0 auto;
+    padding: 1.5rem;
+    border: 3px solid #315d47;
+    border-radius: 14px;
+    background-color: #fff;
+    box-shadow: 0 6px 18px rgb(49 93 71 / 15%);
+}
+
+.logo {
+    display: block;
+    width: 70px;
+    height: 70px;
+    margin: 0 auto 0.5rem;
+    border: 2px solid #8b1010;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+h1, h2 { 
+    color: #315d47; 
+    text-align: center; 
+}
+h2 {
+     margin: 1.2rem 0 0.5rem; 
+     font-size: 1.1rem; 
+    }
+.sub {
+     margin-bottom: 1rem;
+      text-align: center;
+       color: #6f756e;
+        font-size: 0.9rem; 
+    }
+
+label { display: block; 
+    margin-top: 0.8rem;
+     color: #315d47;
+      font-weight: bold; 
+    }
+
+input, select {
+    width: 100%;
+    min-height: 42px;
+    margin-top: 0.25rem;
+    padding: 0.5rem 0.8rem;
+    border: 2px solid #b9d5c4;
+    border-radius: 8px;
+    font-size: 1rem;
+}
+
+input.bad { border-color: #b00020; 
+    background-color: #fdecee;
+ }
+
+button {
+    margin: 1rem 0.5rem 0 0;
+    padding: 0.7rem 1.2rem;
+    border: 2px solid #315d47;
+    border-radius: 6px;
+    background-color: #315d47;
+    color: #fff;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+     background-color: #1e392b; 
+}
+
+button.secondary { 
+    background-color: #fff;
+     color: #315d47;
+     }
+
+.result {
+    min-height: 1.5rem;
+    margin-top: 1rem;
+    padding: 0.7rem;
+    border-radius: 8px;
+    background: #d9eee1;
+    color: #1e392b;
+    font-weight: bold;
+    text-align: center;
+}
+
+.result:empty { display: none; }
+
+#history {
+     margin-left: 1.2rem; 
+    font-size: 0.9rem;
+ }
+
+.back {
+    display: block;
+    margin-top: 1.2rem;
+    color: #315d47;
+    font-weight: bold;
+    text-align: center;
+}

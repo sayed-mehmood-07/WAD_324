@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Al Karam Kebab - Home</title>
+    <link rel="stylesheet" href="index.css">
+    <script src="index.js" defer></script>
+</head>
+<body data-page="home" data-root="">
+
+    <main class="home-main">
+        <section class="welcome">
+            <h2>Welcome to Al Karam Kebab</h2>
+            <p class="tagline">Delicious Food, Fresh Taste!</p>
+            <p>
+                Welcome to Al Karam Kebab. Enjoy delicious kebabs, pizzas,
+                burgers, chicken meals, and family deals.
+            </p>
+        </section>
+
+        <section class="popular-food">
+            <h2 class="section-title">Our Popular Food</h2>
+            <div class="food-grid">
+                <article class="food-card">
+                    <img data-src="assets/images/home-durum.png" alt="Durum Kebab" class="food-image">
+                    <div class="food-caption">
+                        <h3>Durum Kebab</h3>
+                        <p>A delicious wrap filled with tasty meat and fresh ingredients.</p>
+                    </div>
+                </article>
+
+                <article class="food-card">
+                    <img data-src="assets/images/home-pizza.jpg" alt="Pizza Turca" class="food-image">
+                    <div class="food-caption">
+                        <h3>Pizza Turca</h3>
+                        <p>A tasty Turkish-style pizza for food lovers.</p>
+                    </div>
+                </article>
+
+                <article class="food-card">
+                    <img data-src="assets/images/home-burger.jpg" alt="Burgers" class="food-image">
+                    <div class="food-caption">
+                        <h3>Burgers</h3>
+                        <p>Enjoy delicious burgers prepared for your appetite.</p>
+                    </div>
+                </article>
+
+                <article class="food-card">
+                    <img data-src="assets/images/home-meals.jpg" alt="Chicken Meals" class="food-image">
+                    <div class="food-caption">
+                        <h3>Chicken Meals</h3>
+                        <p>Enjoy chicken dishes with tasty sides.</p>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="gallery">
+            <h2 class="section-title">Food Gallery</h2>
+            <p class="gallery-note">Keep scrolling: each picture loads only when it reaches your screen.</p>
+            <div class="gallery-grid">
+                <figure class="gallery-item">
+                    <img data-src="assets/images/durum-kebab.png" alt="Durum Kebab wrap">
+                    <figcaption>Durum Kebab</figcaption>
+                </figure>
+                <figure class="gallery-item">
+                    <img data-src="assets/images/pizza-pepperoni.png" alt="Pizza Pepperoni">
+                    <figcaption>Pizza Pepperoni</figcaption>
+                </figure>
+                <figure class="gallery-item">
+                    <img data-src="assets/images/chicken-burger.png" alt="Chicken Burger">
+                    <figcaption>Chicken Burger</figcaption>
+                </figure>
+                <figure class="gallery-item">
+                    <img data-src="assets/images/chicken-plate.png" alt="Chicken Plate">
+                    <figcaption>Chicken Plate</figcaption>
+                </figure>
+                <figure class="gallery-item">
+                    <img data-src="assets/images/mixed-kebab.png" alt="Mixed Kebab Plate">
+                    <figcaption>Mixed Kebab Plate</figcaption>
+                </figure>
+                <figure class="gallery-item">
+                    <img data-src="assets/images/family-deal.png" alt="Family Deal">
+                    <figcaption>Family Deal</figcaption>
+                </figure>
+            </div>
+        </section>
+    </main>
+
+    <div class="lazy-status" id="lazy-status"></div>
+
+</body>
+</html>

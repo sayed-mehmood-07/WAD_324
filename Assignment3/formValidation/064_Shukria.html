@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Food Order | Al Karam Kebab</title>
+    <link rel="stylesheet" href="064_Shukria.css">
+    <script src="064_Shukria.js" defer></script>
+</head>
+<body>
+
+    <header class="top-bar">
+        <a class="brand" href="../index.html">
+            <img src="../assets/images/logo.jpg" alt="Al Karam Kebab Logo">
+            <span>AL KARAM KEBAB</span>
+        </a>
+        <a class="back" href="../index.html">Back to Home</a>
+    </header>
+
+    <main class="page">
+        <div class="form-title">
+            <h1>Food Order Form</h1>
+            <p>Member 2: 064 Shukria. Place your order in a few quick steps.</p>
+        </div>
+
+        <form id="orderForm" novalidate>
+            <div class="fields">
+
+                <div class="form-group" id="group-customer">
+                    <label for="customer">Customer Name</label>
+                    <input type="text" id="customer" name="customer" placeholder="Your name">
+                    <small class="error-msg"></small>
+                </div>
+
+                <div class="form-group" id="group-email">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" placeholder="name@example.com">
+                    <small class="error-msg"></small>
+                </div>
+
+                <div class="form-group" id="group-phone">
+                    <label for="phone">Phone</label>
+                    <input type="text" id="phone" name="phone" placeholder="03001234567">
+                    <small class="hint">Format: 03XXXXXXXXX or +923XXXXXXXXX</small>
+                    <small class="error-msg"></small>
+                </div>
+
+                <div class="form-group" id="group-item">
+                    <label for="foodItem">Food Item</label>
+                    <select id="foodItem" name="foodItem">
+                        <option value="">-- Choose an item --</option>
+                        <option value="Durum Kebab" data-price="350">Durum Kebab (Rs 350)</option>
+                        <option value="Chicken Burger" data-price="450">Chicken Burger (Rs 450)</option>
+                        <option value="Chicken Plate" data-price="900">Chicken Plate (Rs 900)</option>
+                        <option value="Pizza Turca" data-price="2000">Pizza Turca (Rs 2000)</option>
+                        <option value="Family Deal" data-price="3975">Family Deal (Rs 3975)</option>
+                    </select>
+                    <small class="error-msg"></small>
+                </div>
+
+                <div class="form-group" id="group-quantity">
+                    <label for="quantity">Quantity</label>
+                    <input type="number" id="quantity" name="quantity" placeholder="1 to 20">
+                    <small class="error-msg"></small>
+                </div>
+
+                <div class="form-group" id="group-orderType">
+                    <span class="group-label">Order Type</span>
+                    <div class="option-row">
+                        <label><input type="radio" name="orderType" value="Dine-in"> Dine-in</label>
+                        <label><input type="radio" name="orderType" value="Takeaway"> Takeaway</label>
+                    </div>
+                    <small class="error-msg"></small>
+                </div>
+
+                <div class="form-group full-width" id="group-sauces">
+                    <span class="group-label">Sauces (choose at least one)</span>
+                    <div class="option-row">
+                        <label><input type="checkbox" name="sauces" value="Garlic"> Garlic</label>
+                        <label><input type="checkbox" name="sauces" value="Chilli"> Chilli</label>
+                        <label><input type="checkbox" name="sauces" value="Yogurt"> Yogurt</label>
+                        <label><input type="checkbox" name="sauces" value="No sauce"> No sauce</label>
+                    </div>
+                    <small class="error-msg"></small>
+                </div>
+
+                <div class="full-width total-box" id="totalBox">Order total: Rs 0</div>
+
+            </div>
+
+            <div class="btn-row">
+                <button type="submit">Place Order</button>
+                <button type="reset" class="secondary">Reset</button>
+            </div>
+
+            <div class="success-box" id="successBox"></div>
+        </form>
+    </main>
+
+</body>
+</html>

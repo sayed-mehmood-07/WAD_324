@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Delivery Information | Al Karam Kebab</title>
+    <link rel="stylesheet" href="007_Mehmood.css">
+    <script src="007_Mehmood.js" defer></script>
+</head>
+<body>
+
+    <header class="top-bar">
+        <a class="brand" href="../index.html">
+            <img src="../assets/images/logo.jpg" alt="Al Karam Kebab Logo">
+            <span>AL KARAM KEBAB</span>
+        </a>
+        <a class="back" href="../index.html">Back to Home</a>
+    </header>
+
+    <main class="page">
+        <div class="form-title">
+            <h1>Delivery Information</h1>
+            <p>Member 3: 007 Mehmood. Tell us where to bring your food.</p>
+        </div>
+
+        <form id="deliveryForm" novalidate>
+            <div class="fields">
+
+                <div class="form-group" id="group-receiver">
+                    <label for="receiver">Receiver Name</label>
+                    <input type="text" id="receiver" name="receiver" placeholder="Who will receive the food?">
+                    <small class="error-msg"></small>
+                </div>
+
+                <div class="form-group" id="group-email">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" placeholder="name@example.com">
+                    <small class="error-msg"></small>
+                </div>
+
+                <div class="form-group" id="group-phone">
+                    <label for="phone">Contact Number</label>
+                    <input type="text" id="phone" name="phone" placeholder="03001234567">
+                    <small class="hint">Format: 03XXXXXXXXX or +923XXXXXXXXX</small>
+                    <small class="error-msg"></small>
+                </div>
+
+                <div class="form-group" id="group-address">
+                    <label for="address">Street Address</label>
+                    <input type="text" id="address" name="address" placeholder="House no, street, sector">
+                    <small class="error-msg"></small>
+                </div>
+
+                <div class="form-group" id="group-postal">
+                    <label for="postal">Postal Code</label>
+                    <input type="text" id="postal" name="postal" placeholder="e.g. 44000">
+                    <small class="hint">Exactly 5 digits.</small>
+                    <small class="error-msg"></small>
+                </div>
+
+                <div class="form-group" id="group-area">
+                    <label for="area">Delivery Area</label>
+                    <select id="area" name="area">
+                        <option value="">-- Select area --</option>
+                        <option value="F-6">F-6</option>
+                        <option value="F-7">F-7</option>
+                        <option value="G-9">G-9</option>
+                        <option value="Blue Area">Blue Area</option>
+                        <option value="Saddar">Saddar (Rawalpindi)</option>
+                    </select>
+                    <small class="error-msg"></small>
+                </div>
+
+                <div class="form-group" id="group-portions">
+                    <label for="portions">Number of Portions</label>
+                    <input type="number" id="portions" name="portions" placeholder="1 to 50">
+                    <small class="error-msg"></small>
+                </div>
+
+                <div class="form-group" id="group-time">
+                    <span class="group-label">Delivery Time</span>
+                    <div class="option-row">
+                        <label><input type="radio" name="time" value="As soon as possible"> ASAP</label>
+                        <label><input type="radio" name="time" value="Within 1 hour"> Within 1 hour</label>
+                        <label><input type="radio" name="time" value="This evening"> This evening</label>
+                    </div>
+                    <small class="error-msg"></small>
+                </div>
+
+                <div class="form-group full-width" id="group-confirm">
+                    <div class="option-row">
+                        <label><input type="checkbox" id="confirm" name="confirm"> I confirm that the address above is correct</label>
+                    </div>
+                    <small class="error-msg"></small>
+                </div>
+
+            </div>
+
+            <div class="btn-row">
+                <button type="submit">Confirm Delivery</button>
+                <button type="reset" class="secondary">Reset</button>
+            </div>
+
+            <div class="success-box" id="successBox"></div>
+        </form>
+    </main>
+
+</body>
+</html>
